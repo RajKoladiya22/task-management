@@ -1,0 +1,1 @@
+{"version":3,"file":"index.js","sourceRoot":"","sources":["../../../src/routes/v1/index.ts"],"names":[],"mappings":";;AACA,qCAAiC;AACjC,gEAAoE;AAEpE,MAAM,MAAM,GAAG,IAAA,gBAAM,GAAE,CAAC;AACxB,MAAM,CAAC,GAAG,CAAC,GAAG,EAAE,CAAC,GAAG,EAAE,GAAG,EAAC,EAAE;IACxB,IAAA,kCAAmB,EAAC,GAAG,EAAE,GAAG,EAAE,mBAAmB,CAAC,CAAC;AACvD,CAAC,CAAC,CAAC;AACH,kBAAe,MAAM,CAAC"}

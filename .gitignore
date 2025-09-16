@@ -1,0 +1,17 @@
+node_modules
+# Keep environment variables out of version control
+.env
+.env.development
+.env.production
+.env.local
+/node_modules
+# /dist
+/logs
+/test
+.vercel
+.env*.local
+<<<<<<< HEAD
+prisma/migrations
+dist/tsconfig.tsbuildinfo
+
+dist/tsconfig.tsbuildinfo

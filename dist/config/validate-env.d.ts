@@ -1,0 +1,27 @@
+export declare const validatedEnv: {
+    NODE_ENV: "local" | "development" | "production";
+    HOST: string;
+    PORT: number;
+    DATABASE_URL: string;
+    DB_HOST: string;
+    DB_PORT: number;
+    DB_USERNAME: string;
+    DB_PASSWORD: string;
+    DB_NAME: string;
+    JWT_SECRET: string;
+    JWT_EXPIRES_IN: string;
+    JWT_REFRESH_SECRET: string;
+    JWT_REFRESH_EXPIRES_IN: string;
+    GOOGLE_CLIENT_ID: string;
+    GOOGLE_CLIENT_SECRET: string;
+    GOOGLE_CALLBACK_URL: string;
+    SENDGRID_API_KEY: string;
+    STATIC_TOKEN: string;
+    SALT_ROUNDS: string;
+    AWS_BUCKET_NAME?: string | undefined;
+    AWS_REGION?: string | undefined;
+    AWS_ACCESS_KEY_ID?: string | undefined;
+    AWS_SECRET_ACCESS_KEY?: string | undefined;
+    AWS_ENDPOINT?: string | undefined;
+    CDN_ENDPOINT?: string | undefined;
+};
